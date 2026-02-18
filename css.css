@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: darkgray;
+}
+
+nav {
+    background-color: darkblue; /* Ito ay para i-Changed navigation ang background color */
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+p {
+    text-align: center;
+    font-size: 18px;
+    color: #333; /* paltan ang paragraph text color */
+}
+
+.gallery {
+    text-align: center;
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery img {
+    width: 100%;
+    height: 350px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* lagyan ng box-shadow */
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05); /* konting zoom effect */
+}

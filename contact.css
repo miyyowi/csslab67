@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fce4ec;
+}
+
+nav {
+    background-color: #ad1457;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.contact-info {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: lightgray;
+}
